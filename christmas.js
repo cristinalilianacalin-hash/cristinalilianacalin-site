@@ -73,7 +73,7 @@
     function tick() {
       var ms = target - new Date();
       if (isNaN(ms) || ms <= 0) {
-        box.innerHTML = '<p class="mono">The last order day for the US has passed</p><p class="xm-order-by">Santa&#8217;s sleigh has left for the US. The letter still arrives in 48 hours, and the gift that arrives twice still works.</p>';
+        box.innerHTML = '<p class="mono">The last order day for the US has passed</p><p class="xm-order-by">Santa&#8217;s sleigh has left for the US. The letter still arrives in 48 hours.</p>';
         return;
       }
       var mins = Math.floor(ms / 60000);
