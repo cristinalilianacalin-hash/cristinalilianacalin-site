@@ -194,7 +194,7 @@
         if (b.teen) btn.className += ' is-teen';
         btn.appendChild(el('span', null, b.title));
         if (b.teen) btn.appendChild(el('span', 'tg-q', 'FROM: SANTA (verified) + a letter from the author'));
-        btn.appendChild(el('small', null, b.twice ? 'Letter now, book in January' : b.avail));
+        btn.appendChild(el('small', null, b.avail));
         btn.addEventListener('click', function () { choose('book', b.slug); });
         wrap.appendChild(btn);
       });
@@ -315,7 +315,6 @@
     box.appendChild(el('p', null, 'Print it, slip it inside the cover, and let the book do the rest.'));
     box.appendChild(el('p', 'xm-help', 'Cristina will email you the PDF within 48 hours.'));
     var chosen = bookBy(answers.book);
-    if (chosen && chosen.twice) box.appendChild(el('p', 'xm-help', 'This one is the gift that arrives twice: the letter and card can go under the tree now, the printed book follows in January.'));
     if (rec) {
       var r = el('div', 'xm-rec'); r.appendChild(coverNode(rec));
       var t = el('div'); t.appendChild(el('p', 'mono', 'Santa’s pick for ' + (answers.their_name || 'them')));
